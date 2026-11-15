@@ -37,5 +37,7 @@ Norsk pensjonskalkulator (React + TS + Vite, klient-side, ingen backend). Dette 
 ## Bygg / verifisering
 - `npm run build` (Vite), `npm run typecheck`, og `node src/sanity-test.mjs` (forventet:
   brutto 24–34k / netto 22–30k for defaults, realkroner). CI (`ci.yml`) kjører typecheck +
-  sanity-test + build på hver push. Deps vedlikeholdes av delt Renovate-preset
-  (`ValiantEvers/renovate-config`, `renovate.json` siden 2026-07-23).
+  sanity-test + build på hver push. **Renovate er slått av her fra 2026-11-15**
+  (`"enabled": false` i `renovate.json`): site-kopien `pensjonskalkulator-src/` får
+  oppdateringene, og ved den årlige synken kopieres `package.json` og låsefila derfra.
+  Før det sto speilet for flest Renovate-PR-er (9 på 90 dager) for kode som bare speiles.

@@ -1,4 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>ValiantEvers/renovate-config"]
+  "extends": ["github>ValiantEvers/renovate-config"],
+  "description": "Disabled 2026-11-15: this mirror's dependencies follow pensjonskalkulator-src in the site repo, which Renovate maintains. Copy package.json and the lockfile from there at the yearly sync.",
+  "enabled": false
 }
