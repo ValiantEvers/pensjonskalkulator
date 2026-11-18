@@ -30,6 +30,10 @@ nominal and real kroner, broken down by source, with a tax-adjusted net figure a
   trinnskatt, pensjonsskattefradrag og separat ASK-gevinstbeskatning.
 - **Delbar URL-state** — alle inputs synkes til query-stringen
   ([`src/lib/useUrlState.ts`](src/lib/useUrlState.ts)), så et scenario kan deles via lenke.
+- **Norsk og engelsk** — all tekst ligger i [`src/lib/i18n.tsx`](src/lib/i18n.tsx). `?lang=en` gir engelsk,
+  ellers følger siden `ve-lang` fra resten av evers.no. NAVs norske fagord (folketrygd, AFP, G,
+  delingstall) står i parentes i den engelske teksten, siden det er dem leseren møter hos NAV.
+  *English for people working in Norway: add `?lang=en`.*
 - **Tilgjengelighet** — respekterer `prefers-reduced-motion`
   ([`src/lib/usePrefersReducedMotion.ts`](src/lib/usePrefersReducedMotion.ts)).
 - **TypeScript + typecheck og bygg i CI** — `tsc --noEmit` og produksjons-build på hver push.
@@ -88,7 +92,7 @@ som beslutningsgrunnlag.**
 ## Tilgjengelighet / Accessibility
 
 100 % klient-side (ingen cookies, ingen tracking). Animasjoner respekterer `prefers-reduced-motion`.
-Tallformat følger `nb-NO`. Fargekontrast er ikke formelt WCAG-AA-revidert — nevnt ærlig.
+Tallformat følger `nb-NO` på norsk og `en-GB` på engelsk (beløpene er fortsatt i kroner). Fargekontrast er ikke formelt WCAG-AA-revidert — nevnt ærlig.
 
 ## Deploy
 

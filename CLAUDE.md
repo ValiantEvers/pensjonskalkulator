@@ -26,6 +26,12 @@ Norsk pensjonskalkulator (React + TS + Vite, klient-side, ingen backend). Dette 
   tall og flater, `accent-ink` `#B03418` for liten aksenttekst, `muted` `#766F65` uten
   `/80`- eller `/70`-varianter. Kilden er `DESIGN.md`, «Contrast in the cream family».
 
+## Språk (fra 2026-11-17)
+- All synlig tekst ligger i `src/lib/i18n.tsx`, norsk (`no`) og engelsk (`en`). **Ny eller endret
+  tekst skal inn i begge**; TypeScript feller en nøkkel som mangler i `en`. Velges med `?lang=en`
+  eller `ve-lang` i localStorage (samme nøkkel som evers.no; alt annet enn `en` gir norsk).
+- `useUrlState` beholder `lang` når lenken skrives på nytt. Fjern ikke det.
+
 ## Modell og årlig vedlikehold
 - All matematikk i `src/pension-engine.ts` (React-fri, testbar isolert). Skattemodell i
   `src/lib/tax.ts` (2026-satser).
