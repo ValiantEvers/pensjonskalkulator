@@ -29,7 +29,9 @@ nominal and real kroner, broken down by source, with a tax-adjusted net figure a
 - **Norsk skattemodell (2026)** — [`src/lib/tax.ts`](src/lib/tax.ts): alminnelig inntekt, trygdeavgift,
   trinnskatt, pensjonsskattefradrag og separat ASK-gevinstbeskatning.
 - **Delbar URL-state** — alle inputs synkes til query-stringen
-  ([`src/lib/useUrlState.ts`](src/lib/useUrlState.ts)), så et scenario kan deles via lenke.
+  ([`src/lib/useUrlState.ts`](src/lib/useUrlState.ts)), så et scenario kan deles via lenke. Knappen
+  «Kopier lenke til utregningen» under resultatet kopierer den (med språket som vises; innebygd peker
+  den på fullversjonen), og viser lenken i et felt hvis nettleseren nekter utklippstavlen.
 - **Norsk og engelsk** — all tekst ligger i [`src/lib/i18n.tsx`](src/lib/i18n.tsx). `?lang=en` gir engelsk,
   ellers følger siden `ve-lang` fra resten av evers.no. NAVs norske fagord (folketrygd, AFP, G,
   delingstall) står i parentes i den engelske teksten, siden det er dem leseren møter hos NAV.
