@@ -34,6 +34,10 @@ nominal and real kroner, broken down by source, with a tax-adjusted net figure a
   ellers følger siden `ve-lang` fra resten av evers.no. NAVs norske fagord (folketrygd, AFP, G,
   delingstall) står i parentes i den engelske teksten, siden det er dem leseren møter hos NAV.
   *English for people working in Norway: add `?lang=en`.*
+- **Kan bygges inn** — `?embed=1` gir en slank utgave for `<iframe>` med lenke til fullversjonen, og
+  høyden meldes til forelder-siden med `postMessage` ([`src/lib/embed.ts`](src/lib/embed.ts)).
+  Kodesnutten (med origin-sjekk og en vanlig lenke tilbake) ligger under «Bygg inn» nederst på siden.
+  *Embeddable: `?embed=1`, snippet at the bottom of the page.*
 - **Tilgjengelighet** — respekterer `prefers-reduced-motion`
   ([`src/lib/usePrefersReducedMotion.ts`](src/lib/usePrefersReducedMotion.ts)).
 - **TypeScript + typecheck og bygg i CI** — `tsc --noEmit` og produksjons-build på hver push.

@@ -30,7 +30,10 @@ Norsk pensjonskalkulator (React + TS + Vite, klient-side, ingen backend). Dette 
 - All synlig tekst ligger i `src/lib/i18n.tsx`, norsk (`no`) og engelsk (`en`). **Ny eller endret
   tekst skal inn i begge**; TypeScript feller en nøkkel som mangler i `en`. Velges med `?lang=en`
   eller `ve-lang` i localStorage (samme nøkkel som evers.no; alt annet enn `en` gir norsk).
-- `useUrlState` beholder `lang` når lenken skrives på nytt. Fjern ikke det.
+- `useUrlState` beholder `lang` og `embed` når lenken skrives på nytt. Fjern ikke det.
+- **Innbygging (`?embed=1`, `src/lib/embed.ts`):** andre nettsteder kan ha kalkulatoren i en iframe.
+  Meldingstypen `evers-pensjonskalkulator-hoyde` og URL-en står i kodesnutter på andres sider:
+  **endres de, slutter rammene der å vokse.** Ansvarsteksten skal alltid stå i den innebygde utgaven.
 
 ## Modell og årlig vedlikehold
 - All matematikk i `src/pension-engine.ts` (React-fri, testbar isolert). Skattemodell i
