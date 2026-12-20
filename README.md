@@ -5,7 +5,8 @@
 **Norsk pensjonskalkulator — estimer månedlig pensjon (folketrygd + tjenestepensjon + IPS/ASK) med en
 transparent, fullt dokumentert modell.**
 A client-side Norwegian pension calculator: project your monthly retirement income with a transparent,
-fully documented model. No backend, no tracking, no cookies — every calculation runs in the browser.
+fully documented model. No backend, no cookies — every calculation runs in the browser, and the numbers you enter stay there.
+The live site counts page views (path, referring host, country, device type); copies of this repo do not.
 
 **Live:** [www.evers.no/pensjonskalkulator](https://www.evers.no/pensjonskalkulator/)
 
@@ -97,7 +98,8 @@ som beslutningsgrunnlag.**
 
 ## Tilgjengelighet / Accessibility
 
-100 % klient-side (ingen cookies, ingen tracking). Animasjoner respekterer `prefers-reduced-motion`.
+100 % klient-side, ingen cookies. Tallene du skriver inn, blir i nettleseren. Den publiserte siden teller
+sidevisninger (sti, nettstedet besøket kom fra, land, enhetstype), men ikke når den er bygget inn hos andre. Animasjoner respekterer `prefers-reduced-motion`.
 Tallformat følger `nb-NO` på norsk og `en-GB` på engelsk (beløpene er fortsatt i kroner). Fargekontrast er ikke formelt WCAG-AA-revidert — nevnt ærlig.
 
 ## Deploy
