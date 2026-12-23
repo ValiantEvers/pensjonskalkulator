@@ -8,7 +8,7 @@ Norsk pensjonskalkulator (React + TS + Vite, klient-side, ingen backend). Dette 
   bygges fra en in-tree-kopi `pensjonskalkulator-src/` i `ValiantEvers.github.io` (egen
   GitHub Actions-workflow). Dette repoet er den frittstående speil-/portefølje-kopien.
 - De to holdes manuelt i synk ved de (~årlige) sats-/G-oppdateringene — **sist synket
-  2026-10-18** (rolig drakt; satsene 2026-10-15: 2026-satser inkl. revidert budsjett juni 2026; før det 2026-07-04: 2025-satser
+  2026-12-23** (2027-satsene; før det 2026-10-18: rolig drakt; satsene 2026-10-15: 2026-satser inkl. revidert budsjett juni 2026; før det 2026-07-04: 2025-satser
   korrigert + FV-annuitet for negative avkastninger; oppdater datoen her ved neste synk). **Eneste tilsiktede
   forskjell:** `vite.config.ts` her bygger til `dist/`; site-kopien til `../pensjonskalkulator`.
   Ikke «fiks» bort denne forskjellen.
@@ -40,7 +40,7 @@ Norsk pensjonskalkulator (React + TS + Vite, klient-side, ingen backend). Dette 
 
 ## Modell og årlig vedlikehold
 - All matematikk i `src/pension-engine.ts` (React-fri, testbar isolert). Skattemodell i
-  `src/lib/tax.ts` (2027-satser, vedtatt 14.12.2026).
+  `src/lib/tax.ts` (2027-satser, vedtatt 2026-12-14).
 - **Årlig oppdatering:** `G_DEFAULT` (mai), skattekonstanter (statsbudsjett i desember, og
   sjekk revidert budsjett i juni — det endret pensjonsfradraget i 2026),
   delingstall per kohort.
