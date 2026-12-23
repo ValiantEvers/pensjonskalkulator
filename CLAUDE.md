@@ -40,7 +40,7 @@ Norsk pensjonskalkulator (React + TS + Vite, klient-side, ingen backend). Dette 
 
 ## Modell og årlig vedlikehold
 - All matematikk i `src/pension-engine.ts` (React-fri, testbar isolert). Skattemodell i
-  `src/lib/tax.ts` (2026-satser).
+  `src/lib/tax.ts` (2027-satser, vedtatt 14.12.2026).
 - **Årlig oppdatering:** `G_DEFAULT` (mai), skattekonstanter (statsbudsjett i desember, og
   sjekk revidert budsjett i juni — det endret pensjonsfradraget i 2026),
   delingstall per kohort.
